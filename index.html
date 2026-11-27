@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TecnoFix: reparación y mantenimiento de computadoras y venta de accesorios tecnológicos.">
+  <title>TecnoFix | Soluciones tecnológicas</title>
+  <style>
+    :root{--navy:#102b50;--blue:#1267a5;--sky:#58b9ff;--bg:#f4f7fb;--ink:#17283d;--muted:#63748a}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:white}
+    .wrap{width:min(1080px,92%);margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:16px}
+    .brand{font-size:1.5rem;font-weight:900;letter-spacing:1px;color:var(--navy)}.brand span{color:var(--blue)}
+    nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}
+    .hero{background:linear-gradient(135deg,var(--navy),var(--blue));color:white;padding:65px 0 55px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}
+    .eyebrow{color:#a9dcff;font-weight:800;letter-spacing:2px;font-size:.8rem}
+    h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.1;margin:12px 0}
+    .hero p{max-width:610px;color:#e0efff}.computer{font-size:clamp(7rem,18vw,12rem);text-align:center}
+    .btn{display:inline-block;background:#fff;color:var(--navy);padding:12px 19px;border-radius:9px;text-decoration:none;font-weight:800;margin:8px 8px 0 0}
+    .btn.outline{background:transparent;border:1px solid #b8d9f6;color:white}
+    section{padding:54px 0}.section-title{font-size:2rem;color:var(--navy);margin:0 0 10px}
+    .intro{color:var(--muted);max-width:760px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:25px}
+    .card{background:white;border:1px solid #e2e9f1;border-radius:15px;padding:20px;box-shadow:0 5px 18px #102b500b}
+    .icon{font-size:2.3rem}.card h3{margin:8px 0;color:var(--navy);font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .soft{background:var(--bg)}.products{grid-template-columns:repeat(4,1fr)}
+    .why{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+    .why div{background:white;border-radius:10px;padding:14px;font-weight:700}
+    .contact{background:var(--navy);color:white;text-align:center;border-radius:18px;padding:35px 20px}
+    .contact h2{font-size:2rem;margin:0}.contact p{color:#dcecff}
+    footer{text-align:center;color:var(--muted);font-size:.85rem;padding:22px}
+    @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.computer{font-size:7rem}.cards,.products{grid-template-columns:repeat(2,1fr)}.top{align-items:flex-start;flex-direction:column}}
+    @media(max-width:420px){.cards,.products,.why{grid-template-columns:1fr}nav{gap:12px}}
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <div class="brand">TECNO<span>FIX</span></div>
+    <nav aria-label="Navegación principal">
+      <a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#productos">Productos</a><a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">SOLUCIONES TECNOLÓGICAS</div>
+          <h1>¡Tu computadora en buenas manos!</h1>
+          <p>Reparación, mantenimiento y accesorios tecnológicos para que tus equipos funcionen correctamente.</p>
+          <a class="btn" href="#servicios">Ver servicios</a>
+          <a class="btn outline" href="#productos">Nuestros productos</a>
+        </div>
+        <div class="computer" aria-hidden="true">🖥️</div>
+      </div>
+    </section>
+    <section id="nosotros" class="wrap">
+      <h2 class="section-title">¿Quiénes somos?</h2>
+      <p class="intro">TecnoFix es un negocio dedicado a ofrecer soluciones informáticas. Ayudamos a estudiantes, hogares y empresas a mantener sus computadoras en buen estado mediante servicios técnicos y productos tecnológicos.</p>
+    </section>
+    <section id="servicios" class="soft">
+      <div class="wrap">
+        <h2 class="section-title">Nuestros servicios</h2>
+        <p class="intro">Trabajamos para resolver problemas y mejorar el funcionamiento de tus equipos.</p>
+        <div class="cards">
+          <article class="card"><div class="icon">🔧</div><h3>Reparación de computadoras</h3><p>Diagnóstico y solución de problemas de hardware y software.</p></article>
+          <article class="card"><div class="icon">🧹</div><h3>Mantenimiento preventivo</h3><p>Limpieza y revisión para ayudar a conservar los equipos.</p></article>
+          <article class="card"><div class="icon">💿</div><h3>Instalación de programas</h3><p>Instalación y configuración de programas y sistemas.</p></article>
+          <article class="card"><div class="icon">⚡</div><h3>Mejora de rendimiento</h3><p>Actualización de componentes y optimización del equipo.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="productos" class="wrap">
+      <h2 class="section-title">¿Qué vendemos?</h2>
+      <p class="intro">También ofrecemos accesorios para completar tu espacio de trabajo o estudio.</p>
+      <div class="cards products">
+        <article class="card"><div class="icon">⌨️</div><h3>Teclados</h3><p>Opciones para estudiar, trabajar y jugar.</p></article>
+        <article class="card"><div class="icon">🖱️</div><h3>Ratones</h3><p>Accesorios para controlar tu computadora.</p></article>
+        <article class="card"><div class="icon">🎧</div><h3>Audífonos</h3><p>Para escuchar música, clases y reuniones.</p></article>
+        <article class="card"><div class="icon">🔌</div><h3>Cables y cargadores</h3><p>Accesorios de conexión y alimentación.</p></article>
+      </div>
+    </section>
+    <section class="soft">
+      <div class="wrap">
+        <h2 class="section-title">¿Por qué elegir TecnoFix?</h2>
+        <div class="why">
+          <div>✅ Atención personalizada</div><div>✅ Soluciones informáticas</div>
+          <div>✅ Servicios para hogares y empresas</div><div>✅ Accesorios tecnológicos útiles</div>
+        </div>
+      </div>
+    </section>
+    <section id="contacto" class="wrap">
+      <div class="contact">
+        <h2>¡Contáctanos!</h2>
+        <p>¿Necesitas reparar tu computadora o comprar accesorios? En TecnoFix podemos ayudarte.</p>
+        <p><strong>Teléfono:</strong> Agrega aquí tu número<br><strong>Dirección:</strong> Agrega aquí tu ubicación<br><strong>Redes sociales:</strong> Agrega aquí tus perfiles</p>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 TecnoFix · Soluciones tecnológicas</footer>
+</body>
+</html>
